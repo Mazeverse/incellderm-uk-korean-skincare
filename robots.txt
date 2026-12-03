@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://incellderm-uk-korean-skincare.vercel.app/sitemap.xml
